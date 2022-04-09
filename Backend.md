@@ -1,3 +1,32 @@
+# Main Runner
+The MainRunner acts as the main backend server for the Insight system and is responsible for bringing all the parts of the system together in a controlled fashion. The Main Runner will open up a WebSocket listening on port 8765 using an Asyncio server. This WebSocket allows for back and forth communication between the JavaScript frontend and the Main Runner. The primary function of the Main Runner is to receive image data from the frontend through the WebSocket, and then have this data converted into an OpenCV format. This data can then be passed into the DFGenerator where it will get the landmark data for the received image. Then the Main Runner passes this data into a StateGenerator to get the state of the received image. Then the states can be passed into an AnswerGenerator and this will produce an answer for the Main Runner to pass to the frontend. Once the Main Runner has an answer it is ready to pass along to the frontend it will format it into a JSON format and send it over to the WebSocket. 
+
+The Main Runner has 6 main functions:
+* **compareIrisLandmarks**: This function takes in parameters of irisLandmarks, eyeLandmarks, and eyeAnchors which are key parts of the eye tracking data that can be captured with Mediapipe. This function will then compute the deltas for a series of points around the eye, and then return a list of these deltas. 
+* **process_image**: This function takes in 1 parameter of image_data which is a tuple consisting of a mode, and the image data. The function is then split to different handling for Face or Iris tracking modes. In face tracking mode the function passes the image data into the DFGenerator to get the dataframe from the image_data. Then this is passed along to the state generator and then into the answer generator to produce an answer as output. In iris tracking mode the function will begin by getting the iris landmark info, and then get a list of deltas from that landmark data. Then this list of deltas is added to a queue so that a series of deltas can be evaluated to give an answer to return to the frontend.
+* **convert_image**: This function takes in 1 parameter of im which is an image in Pillow format. This function will then convert the image into an OpenCV format and return it.
+* **recv_image**: This function takes in 1 parameter of WebSocket which is the WebSocket being used for communication. This function will receive JSON data from the frontend, and parse it into its useful parts. It will then convert the image and produce an answer according to the mode being used. The function will then form this answer into a JSON format and send it back to the frontend. This function is run continuously as the backend receives images acting as the main body of the Asyncio server. 
+* **start_websocket**: This function acts to start the websocket and cause the `recv_image` function to run forever. This function will have the websocket opened on localhost listening on port 8765.
+* **main**: Main will start the Asyncio server running the `start_websocket` function
+
+**Global Variables**:
+The Main Runner has global variables that are implemented in the form of ContextVar variables. They are as follows:
+* **current_answer**: holds the current answer that has been given to the frontend.
+* **iris_data_queue**: holds a queue of iris deltas that will be evaluated to generate an answer. This queue's size is set by the MAX_SIZE_IRIRS_DATA_QUEUE variable.
+* **answer_response_counter**: a variable used to skip un-needed executions to save on CPU cycles.
+
+**Machine Learning Models**:
+The machine learning models that are being used can be changed within the Main Runner. The definition of variables `facial_state_generator` and `iris_state_generator` are instantiated with paths to models that are being used by default. These paths can be changed to specify a different model to use.
+
+**Errors**:
+There are several error messages that can be brought up when running the Main Runner:
+* _There was an error with the JSON data from the frontend_: This indicates that the message from the frontend was not in a good JSON format and could not be decoded properly. This error is directly tied to the json.JSONDecodeError exception.
+* _Something is wrong with the received mode type, defaulting to face tracking._: This error message indicates that the mode that was recieved from the frontend was not one of "face" or "iris", and the system has defaulted to trying face tracking.
+* _exception occurred._: This error message indicates that when running the `process_image` function there was an exception that was raised that was not caught.
+* _There was an error with that image and it could not be decoded and opened as an image_: This error message is directly attributed with the UnidentifiedImageError, ValueError and TypeError exceptions, and is most likely to occur when opening an image. It can also be raised if there is another TypeError or ValueError encountered along the path of execution.
+* _There was an error decoding the image data in base64_: This error is directly attributed to the binascii.Error exception and indicates that the data that was received from the server could not be decoded in base64. Please ensure that the received data has not been corrupted and is properly formatted.
+
+
 -- In depth on each class 
 
 Kaitlin & Noah & Roxanne
