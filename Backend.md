@@ -45,7 +45,7 @@ The Iris Answer Generator also works by generating an answer using an ensemble c
 
 The Facial & Iris Answer Generators each have 4 main functions:
 * **clear_queue**: This function reinitializes the queue to a size of 30 for the Facial Answer Generator and 3 for the Iris Answer Generator.
-* **add_frame_to_queue**: This function takes in a new state from the State Generator and pushes it into the queue. Simultaneously this function will also pop the first state from the queue. 
+* **add_frame_to_queue**: This function takes in a new state from the State Generator and pushes it into the queue. The function then pops the first state from the queue. 
 * **determine_series**: This function takes in two parameters. The first parameter, state, can be “Yes” or “No”. If state is set to “Yes” determine_series will check for a yes series, if state is set to “No” determine_serires will check for a “No” series. The second parameter is the number of frames that are required to create a series. The function then traverses the queue and checks if there are enough states of the specified type (“Yes” or “No”). If there are enough frames of the specified type then the function returns true, false otherwise. 
 * **determine_answer**: This function calls the determine_series function and returns “Yes”, “No”, or “Undefined” depending on if a “Yes” or “No” series was present. 
 
