@@ -1,3 +1,5 @@
+![Basic diagram of backend system](https://i.imgur.com/rbHTCjD.png)
+
 # Main Runner
 The MainRunner acts as the main backend server for the Insight system and is responsible for bringing all the parts of the system together in a controlled fashion. The Main Runner will open up a WebSocket listening on port 8765 using an Asyncio server. This WebSocket allows for back and forth communication between the JavaScript frontend and the Main Runner. The primary function of the Main Runner is to receive image data from the frontend through the WebSocket, and then have this data converted into an OpenCV format. This data can then be passed into the DFGenerator where it will get the landmark data for the received image. Then the Main Runner passes this data into a StateGenerator to get the state of the received image. Then the states can be passed into an AnswerGenerator and this will produce an answer for the Main Runner to pass to the frontend. Once the Main Runner has an answer it is ready to pass along to the frontend it will format it into a JSON format and send it over to the WebSocket. 
 
