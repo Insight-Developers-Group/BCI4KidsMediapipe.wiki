@@ -169,8 +169,6 @@ The rest of the cells train the models and plot the confusion matrices of each k
 ![image](https://user-images.githubusercontent.com/17505633/162802253-cbb4a736-39f3-4763-a908-397c78001543.png)
 
 
-6. The Last Cell is a quick test which opens a CV2 image window to test the states. the length of intake has to be updated with the seqLen:
-![image](https://user-images.githubusercontent.com/17505633/162801316-426dfe3f-06cb-4913-9485-7689982e40ae.png)
-here sequence is defined with the last 28 frames as 28 was the value from step 3
+6. The Cell defining function `main2` is a quick test which opens a CV2 image window to test the actions. 
 
 ### State Based
