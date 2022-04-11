@@ -136,14 +136,25 @@ The rest of the cells train the models and plot the confusion matrices of each k
 ![image](https://user-images.githubusercontent.com/17505633/162802123-52d88e67-a57f-4a45-8c1b-75c38930f205.png)
 
 6. The Last Cell is a quick test which opens a CV2 image window to test the states. the length of intake has to be updated with the seqLen:
+
 ![image](https://user-images.githubusercontent.com/17505633/162801316-426dfe3f-06cb-4913-9485-7689982e40ae.png)
+
 here sequence is defined with the last 28 frames as 28 was the value from step 3
 
 
-### State Based
+### State Based - Current Usage
+**File Path:** `Machine_Learning_Model/Facial Model Training.ipynb`
+1. Update the filenames in the lists with the csvs for each state you've created
+![image](https://user-images.githubusercontent.com/17505633/162803163-cb79fb26-c10b-4aeb-81e2-fa1ef4b4dfe2.png)
+2. There are multiple pipelines available - currently only the Gradient boosting model is used
+3. Save the model with a meaningful name and ensure its loaded back with the correct name:
+![image](https://user-images.githubusercontent.com/17505633/162803412-407f842e-831a-4178-9f88-81964ffe7575.png)
+4. The last cell opens a quick test with cv2, displaying the index of the state (i.e. if neutral was 0 then 0 is displayed when neutral is detected)
+
+
 
 ## Iris
-### Action Based
+### Action Based - Current Usage
 **File Path:** `Machine_Learning_Model/Action_template/Iris_action_training_testing-Copy1.ipynb`
 Important Notes
 1. First Cell Ensures the version of tensorflow 
@@ -171,4 +182,4 @@ The rest of the cells train the models and plot the confusion matrices of each k
 
 6. The Cell defining function `main2` is a quick test which opens a CV2 image window to test the actions. 
 
-### State Based
+
