@@ -1,12 +1,15 @@
 # Welcome to the BCI4KidsMediapipe wiki!
-Backend: https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Backend
+[System Architecture](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/System-Architecture)
 
-Install: https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Installation-&-Dependencies
+[Backend](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Backend)
 
-Frontend Test Guide: https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Run-Tests---Frontend
+[Install](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Installation-&-Dependencies)
 
-Backend Test Guide: https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Running-Tests-in-Backend
+[Frontend Test Guide](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Run-Tests---Frontend)
 
-Machine Learning: https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Running-Jupyter-Notebooks
+[Backend Test Guide](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Running-Tests-in-Backend)
 
-Extra Server: https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Running-Dummy-Server
+[Machine Learning](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Running-Jupyter-Notebooks)
+
+[Extra Server](https://github.com/Insight-Developers-Group/BCI4KidsMediapipe/wiki/Running-Dummy-Server)
+
