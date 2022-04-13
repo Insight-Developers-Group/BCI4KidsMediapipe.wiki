@@ -18,8 +18,10 @@ Instructions for how to install and run InSight for the first time on a Windows 
 * `$ pip install opencv-python==4.5.5.64`
 * `$ pip install scikit-learn==0.20.3`
 
-6. Install frontend dependencies... Dylan :) 
+6. For the frontend, InSight makes use of the node package manager to install and maintain all necessary dependencies. Ensure that node.js has been downloaded on your local device by running the command `npm -v`. If it has not been installed, you can get node.js [here](https://nodejs.org/en/download/).
 
-7. Run frontend ... Dylan (feel free to change the step numbers if running frontend requires several steps since it requires doing to localhost thing in the web browser and such)
+7. To install all required dependencies, navigate to the folder `BCI4KidsMediapipe/Frontend/insight` and execute the command `npm install`.
 
-8. Run backend by opening a command prompt in the `BCI4Kidz\Python_Backend` folder and typing `python MainRunner.py` into the command prompt. Note that you will see a TensorFlow dlerror, this error can be ignored as we have not set up TensorFlow to run using the GPU.
+8. Run frontend by opening a command prompt to the folder `BCI4KidsMediapipe/Frontend/insight` and executing the command `npm start`. The website will now be running locally and can be found at `localhost:3000` in your web browser of choice.
+
+9. Run backend by opening a command prompt in the `BCI4Kidz\Python_Backend` folder and typing `python MainRunner.py` into the command prompt. Note that you will see a TensorFlow dlerror, this error can be ignored as we have not set up TensorFlow to run using the GPU.
