@@ -33,7 +33,7 @@ The Dataframe Generator takes in an image and uses the MediaPipe library to gath
 
 Along with collecting facial and iris landmarks the Dataframe Generator also handles two errors. The Dataframe Generator will return a NoFaceDetectedExpection when no face is detected by MediaPipe and will return a MultiFaceDetectedException when two or more faces are detected by MediaPipe. These two checks are done using [MediaPipe’s face detection](https://google.github.io/mediapipe/solutions/face_detection.html). 
 
-**Facial Dataframe Generator**
+## Facial DataFrame Generator
 
 The Facial Dataframe Generator utilizes 468 facial landmarks and uses MediaPipe’s built-in [mulit_face_landmarks collection](https://google.github.io/mediapipe/solutions/face_mesh.html).  
 
@@ -41,7 +41,7 @@ The Facial Dataframe Generator has 2 main functions:
 * **get_face_landmarks**: This function takes an image and returns a dataframe containing 468 landmarks. The function starts by checking for the NoFaceDetected and MutiFaceDetected exceptions, it then uses MediaPipe’s multi_face_landmarks to extract the needed landmarks. Those landmarks are then placed in a pandas dataframe. 
 * **display_debug_image**: This function takes in the facial landmark data and the original image. The function then draws the facial landmarks onto the image and opens the image in a window. This can be helpful when debugging a single image. 
 
-**Iris Dataframe Generator**
+## Iris DataFrame Generator
 
 The Iris Dataframe Generator utilizes 48 iris landmarks by [calculating the iris landmarks from the multi_face_landmarks collection](https://github.com/Rassibassi/mediapipeDemos/blob/main/iris.py), and including a subset of the multi_face_landmarks collection. The subset of data points that are included from the muti_face_landmkars collection can be changed by adding data points to the POINTS_IDX variable. Currently points 33, 133, 362, and 263 have been included from the multi_face_landmarks collection.
 
