@@ -55,7 +55,7 @@ The Iris Dataframe Generator has 2 main functions:
 
 
 # State Generator
-The state generator takes in a dataframe specific to the type of model being used and produces a state (Generally YES/NO/NEUTRAL however that is flexible in the code) based off of a predetermined model. The state generator is provided with a model path given to it in the constructor. There are two types of state generators: State-Based State Generator, Action-Based State Generator. 
+The state generator takes in a dataframe specific to the type of model being used and produces a state based off of a predetermined model. The state generator is provided with a model path given to it in the constructor. There are two types of state generators: State-Based State Generator, Action-Based State Generator. 
 
 ## State-Based State Generator
 The state based state generator takes in a PKL file which is given as the `model_path` in the constructor, it also takes in a `model_type`, this corresponds to which states need to be generated. For example, in face mode, the states that can be generated are `["NEUTRAL", "SMILE", "FROWN"]`, whereas for iris mode in state based there is: `["EYES_UP", "EYES_DOWN", "EYES_CENTRE", "EYES_LEFT", "EYES_RIGHT"]`
