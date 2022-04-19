@@ -75,7 +75,7 @@ The methods present in this class are:
 
 1. get_model_path: returns the path provided to the model
 2. get_sequence_length: returns the sequence length
-3. get_state: this requires a list of lists containing the landmarks from the iris df generator. It then creates a sequential model, loads the weights and runs a prediction function on the model, this produces an index which allows us to index into the state list so the meaningful value is returned. (This indicates the ordering of the states must match the indexes produced by the model).
+3. get_state: this requires a list of lists containing the landmarks from the iris df generator. It then creates a sequential model, loads the weights and runs a prediction function on the model, this produces a series of confidences which we take the index of the most confident value, i.e. the max, which allows us to index into the state list so the meaningful value is returned. (This indicates the ordering of the states must match the indexes produced by the model).
 
 
 # Answer Generator
