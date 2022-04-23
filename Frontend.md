@@ -9,27 +9,27 @@ To ensure proper functioning,  place the device in a stable position in a well-l
 
 You should now be able to see a stream from your webcam at the center of the screen, a menu button in the top left, mode switcher in the bottom left, and a help button at the top right corner. Once a valid gesture has been detected, the response cards will be displayed in the bottom right corner. 
 
-## Understanding the Available Modes 
+### Understanding the Available Modes 
 * **Eye Tracking:** If the user has selected Eye tracking mode, a “Yes” response is displayed when the user does an up-down movement of the iris. Similarly, a “No” response is displayed when the user does a left-right movement of the iris. 
 * **Face Tracking:** If the user has selected Face tracking, a “Yes” response is displayed when the user smiles into the webcam and a “No” response is displayed when the user frowns. 
 
-## Understanding the Response Card Stack 
+### Understanding the Response Card Stack 
 The response card stack displays the most recent response at the top. Here, the most recent response was “Yes” and the previous response was a “No”
 
-## Fading of Cards 
+### Fading of Cards 
 The system waits 5 seconds from when the last response was displayed. If no valid gesture has been detected, the card at the top will fade, as shown below: 
 
-## Waiting state
+### Waiting state
 After 5 seconds from when the top card faded, if there is still no gesture detected, the top card is replaced with a waiting card as shown below. This means that the system is waiting for a gesture from the user. Once a valid gesture has been detected, the top card changes to a “Yes” or a “No” card. 
 
-## The Menu 
+### The Menu 
 The menu has the accessibility settings for the application:
 * **About:** Displays information about the application and the developer team. 
 * **Flip Response Card:** Flips the location of the response card stack from bottom right (default) to bottom left and vice versa. 
 * **Enable colorblind mode:** Changes the color of the response cards to accommodate our colorblinded users. 
 * **Darken card text:** Changes the color of the card text from white to black.
 
-## Help 
+### Help 
 Clicking on the help icon at the top right corner, displays information to help new users. 
 
 
