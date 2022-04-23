@@ -19,10 +19,12 @@ The response card stack displays the most recent response at the top. Here, the 
 
 ### Fading of Cards 
 The system waits 5 seconds from when the last response was displayed. If no valid gesture has been detected, the card at the top will fade, as shown below:
+
 ![image](https://user-images.githubusercontent.com/44617658/164836505-34e06c4e-d322-45b5-b2d3-a22f47374ae2.png)
 
 ### Waiting state
 After 5 seconds from when the top card faded, if there is still no gesture detected, the top card is replaced with a waiting card as shown below. This means that the system is waiting for a gesture from the user. Once a valid gesture has been detected, the top card changes to a “Yes” or a “No” card. 
+
 ![image](https://user-images.githubusercontent.com/44617658/164836513-b82a6b6f-f538-4682-8117-c4e9dc9843bb.png)
 
 ### The Menu 
@@ -31,6 +33,7 @@ The menu has the accessibility settings for the application:
 * **Flip Response Card:** Flips the location of the response card stack from bottom right (default) to bottom left and vice versa. 
 * **Enable colorblind mode:** Changes the color of the response cards to accommodate our colorblinded users. 
 * **Darken card text:** Changes the color of the card text from white to black.
+
 ![image](https://user-images.githubusercontent.com/44617658/164836537-227e64ec-92e2-4fab-93a0-f0d497dbd74b.png)
 
 ### Help 
