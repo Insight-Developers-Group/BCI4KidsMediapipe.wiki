@@ -15,6 +15,7 @@ You should now be able to see a stream from your webcam at the center of the scr
 
 ### Understanding the Response Card Stack 
 The response card stack displays the most recent response at the top. Here, the most recent response was “Yes” and the previous response was a “No”
+
 ![image](https://user-images.githubusercontent.com/44617658/164836488-3514d984-5a7c-4c14-ba24-e3a6d2df572a.png)
 
 ### Fading of Cards 
