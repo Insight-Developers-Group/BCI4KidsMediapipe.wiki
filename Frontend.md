@@ -3,9 +3,9 @@ To ensure proper functioning,  place the device in a stable position in a well-l
 
 1. Make sure you are in the directory `/BCI4KidsMediapipe/Python_Backend/`
 2. Execute the following in the terminal `python MainRunner.py`
-In a separate terminal navigate to the frontend directory: `/BCI4KidsMediapipe/Frontend/insight/`
-Run `npm start` to start the frontend.
-Once the frontend starts, a new tab will be opened. Please allow webcam usage if prompted. 
+3. In a separate terminal navigate to the frontend directory: `/BCI4KidsMediapipe/Frontend/insight/`
+4. Run `npm start` to start the frontend.
+5. Once the frontend starts, a new tab will be opened. Please allow webcam usage if prompted. 
 
 You should now be able to see a stream from your webcam at the center of the screen, a menu button in the top left, mode switcher in the bottom left, and a help button at the top right corner. Once a valid gesture has been detected, the response cards will be displayed in the bottom right corner. 
 
